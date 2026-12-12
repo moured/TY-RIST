@@ -1,6 +1,6 @@
 <h2 align="center">✈️ TY-RIST: Tactical YOLO Tricks for Real-time Infrared Small Target Detection</h2> 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdulkarimatrash"><strong>Abdulkarim Atrash</strong></a>
+  <a href="https://www.linkedin.com/in/leventyıldırım"><strong>Abdulkarim Atrash</strong></a>
   ·
   <a href="https://www.linkedin.com/in/omar-moured/"><strong>Omar Moured</strong></a>
   ·
